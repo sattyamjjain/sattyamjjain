@@ -29,14 +29,14 @@ README for: github.com/sattyamjjain
 
 ## About Me
 
-I'm a **Tech Lead at [Attri.ai](https://attri.ai)**. By day I build production multi-agent systems. After hours I build the open-source tools that police them: **agent-audit-kit** (a static scanner for MCP and agent pipelines), **agent-airlock** (a deny-by-default contract layer for agent tool calls) and **Provael** (red-teaming robot policies). I publish the numbers, including the nulls.
+I'm a **Tech Lead at [Attri.ai](https://attri.ai)**, with 6+ years of full-time engineering (since December 2020), the last three in production AI. By day I build production multi-agent systems. After hours I build the open-source tools that police them: **agent-audit-kit** (a static scanner for MCP and agent pipelines), **agent-airlock** (an in-process contract layer for AI agent tool calls) and **Provael** (red-teaming robot policies). I publish the numbers, including the nulls.
 
 **Highlights**
 - **The State of MCP Security 2026:** I scanned 2,303 public MCP server configs; **50.6% declare a remote server with no authentication**. Reproducible offline. [Read the report](https://github.com/sattyamjjain/agent-audit-kit/blob/main/research/state-of-mcp-2026/REPORT.md)
-- **Provael:** red-team and assurance for vision-language-action robot policies, in simulation, with every result reported against a benign control and a 95% interval. **Black Hat Europe 2026 Arsenal.** I also wrote the **Embodied AI Security Top 10**. [provael.com](https://www.provael.com)
-- **Agentify:** Attri.ai's flagship multi-agent platform (**15+ specialized agents**), with a cascading model router and E2B micro-VM sandboxing
+- **Provael:** red-team and assurance for vision-language-action robot policies, in simulation, with every result reported against a benign control and a 95% interval. **Black Hat Europe 2026 Arsenal** and a **NeurIPS 2026 RoboPAD workshop** poster. I also wrote the **Embodied AI Security Top 10**. [provael.com](https://www.provael.com)
+- **Agentify:** Attri.ai's first multi-agent platform (**25+ agents**, MCP integrations across 25+ services), with a cascading model router and E2B micro-VM sandboxing. Since then, **100+ agents** built across newer products and internal operations
 - **MannSetu:** solo-built, voice-first AI mental wellness companion for India, live at [mannsetu.com](https://mannsetu.com) with early users
-- **pyAGI:** an early open-source Python agent framework (2023), acquired by Kyle Morris (co-founder of Banana.dev) and Jeffrey for $10,000
+- **pyAGI:** I created pyAGI, a Python package for agent loops; its PyPI package was acquired by Kyle Morris (co-founder of Banana.dev) and Jeffrey for $10,000
 
 > 10-second summary: **I ship production agents. And police them.**
 
@@ -48,7 +48,7 @@ I'm a **Tech Lead at [Attri.ai](https://attri.ai)**. By day I build production m
 |---|---|
 | **Multi-Agent Systems** | Role design, tool calling, memory, governance, deterministic workflows |
 | **GenAI Engineering** | Cascading model routing, budget controls, evals, guardrails, RAG, micro-VM sandboxing |
-| **Agent Security** | Static scanning, runtime firewalls, capability leases, OWASP Agentic Top-10, red-teaming |
+| **Agent Security** | Static scanning, tool-call contracts, capability leases, OWASP Agentic Top-10, red-teaming |
 | **Cloud Architecture** | AWS + Azure (primary), GCP, multi-tenant SaaS, IaC, queues, caching |
 | **Ops Mindset** | Observability (OpenTelemetry, Datadog, Sentry), incident response, cost visibility, SLAs |
 
@@ -88,16 +88,16 @@ I'm a **Tech Lead at [Attri.ai](https://attri.ai)**. By day I build production m
 
 ## AI Agent Security Stack
 
-I'm building the open-source security infrastructure for AI agents: static analysis, runtime firewalls, and operational control planes, now extending to embodied, physical AI.
+I'm building the open-source security infrastructure for AI agents: static analysis, tool-call contracts, and operational control planes, now extending to embodied, physical AI.
 
 | Layer | Project | What It Does |
 |-------|---------|-------------|
-| **Pre-deployment scanning** | [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) | Static scanner for MCP and agent pipelines: 415 rules (v0.6.25), SARIF, GitHub Action, OWASP Agentic and MCP Top-10 coverage |
-| **Runtime firewall** | [agent-airlock](https://github.com/sattyamjjain/agent-airlock) | Deny-by-default contract layer for agent tool calls: argument validation, ghost-argument stripping, capability leases |
+| **Pre-deployment scanning** | [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) | Static scanner for MCP and agent pipelines: 640+ rules, SARIF, GitHub Action, OWASP Agentic and MCP Top-10 coverage |
+| **Runtime contract layer** | [agent-airlock](https://github.com/sattyamjjain/agent-airlock) | In-process contract layer for AI agent tool calls: argument validation, ghost-argument stripping, capability leases. 13,000+ tests |
 | **Operations control plane** | [ferrumdeck](https://github.com/sattyamjjain/ferrumdeck) | Rust governance engine, budget enforcement, deny-by-default policies |
 | **Agent memory** | [mnemo](https://github.com/sattyamjjain/mnemo) | On-prem, MCP-native agent memory with a hash-chained log an auditor can verify |
 | **Browser security** | [zerotrust](https://github.com/sattyamjjain/zerotrust) | On-device AI threat detection, privacy-first, runs entirely in browser |
-| **Embodied / physical AI** | [Provael](https://github.com/provael/provael) | Red-teams VLA robot policies in simulation; attack-success rate against a benign control with a 95% interval; Black Hat Europe 2026 Arsenal |
+| **Embodied / physical AI** | [Provael](https://github.com/provael/provael) | Red-teams VLA robot policies in simulation; attack-success rate against a benign control with a 95% interval; Black Hat Europe 2026 Arsenal; NeurIPS 2026 RoboPAD workshop |
 
 ---
 
@@ -107,13 +107,13 @@ I'm building the open-source security infrastructure for AI agents: static analy
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/sattyamjjain/agent-audit-kit"><b>agent-audit-kit</b></a><br/>
-      <sub>Static scanner for MCP-connected agent pipelines. 415 rules, OWASP Agentic and MCP Top-10, GitHub Action, SARIF, and the State of MCP Security 2026 census.</sub><br/><br/>
+      <sub>Static scanner for MCP-connected agent pipelines. 640+ rules, OWASP Agentic and MCP Top-10, GitHub Action, SARIF, and the State of MCP Security 2026 census.</sub><br/><br/>
       <img src="https://img.shields.io/github/stars/sattyamjjain/agent-audit-kit?style=flat&label=stars" />
       <img src="https://img.shields.io/github/languages/top/sattyamjjain/agent-audit-kit?style=flat" />
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/sattyamjjain/agent-airlock"><b>agent-airlock</b></a><br/>
-      <sub>Deny-by-default contract layer for agent tool calls: strict argument validation, ghost-argument stripping and capability leases, in-process.</sub><br/><br/>
+      <sub>In-process contract layer for AI agent tool calls: strict argument validation, ghost-argument stripping and capability leases.</sub><br/><br/>
       <img src="https://img.shields.io/github/stars/sattyamjjain/agent-airlock?style=flat&label=stars" />
       <img src="https://img.shields.io/github/languages/top/sattyamjjain/agent-airlock?style=flat" />
     </td>
@@ -152,7 +152,7 @@ I'm building the open-source security infrastructure for AI agents: static analy
 
 | Project | What it is | Links |
 |---|---|---|
-| **pyAGI** | Early open-source Python agent framework (2023); acquired by Kyle Morris and Jeffrey for $10,000 | [Repo](https://github.com/sattyamjjain/pyAGI) · ![Stars](https://img.shields.io/github/stars/sattyamjjain/pyAGI?style=flat&label=stars) |
+| **pyAGI** | Python package for agent loops (first published May 2023); its PyPI package was acquired by Kyle Morris and Jeffrey for $10,000 | [Repo](https://github.com/sattyamjjain/pyAGI) · ![Stars](https://img.shields.io/github/stars/sattyamjjain/pyAGI?style=flat&label=stars) |
 | **inksight** | Forensic signature verification with explainable AI (`pip install inksight`) | [Repo](https://github.com/sattyamjjain/inksight) · ![Stars](https://img.shields.io/github/stars/sattyamjjain/inksight?style=flat&label=stars) |
 | **AgentX** | Unified agent framework playground (tools + eval + obs) | [Repo](https://github.com/sattyamjjain/AgentX) · ![Stars](https://img.shields.io/github/stars/sattyamjjain/AgentX?style=flat&label=stars) |
 | **PrimeAcrossAll** | Same problem across many languages (Docker-based) | [Repo](https://github.com/sattyamjjain/PrimeAcrossAll) · ![Stars](https://img.shields.io/github/stars/sattyamjjain/PrimeAcrossAll?style=flat&label=stars) |
