@@ -32,7 +32,7 @@ README for: github.com/sattyamjjain
 I'm a **Tech Lead at [Attri.ai](https://attri.ai)**, with 6+ years of full-time engineering (since December 2020), the last three in production AI. By day I build production multi-agent systems. After hours I build the open-source tools that police them: **agent-audit-kit** (a static scanner for MCP and agent pipelines), **agent-airlock** (an in-process contract layer for AI agent tool calls) and **Provael** (red-teaming robot policies). I publish the numbers, including the nulls.
 
 **Highlights**
-- **The State of MCP Security 2026:** I scanned 2,303 public MCP server configs; **50.6% declare a remote server with no authentication**. Reproducible offline. [Read the report](https://github.com/sattyamjjain/agent-audit-kit/blob/main/research/state-of-mcp-2026/REPORT.md)
+- **The State of MCP Security 2026:** I scanned 18,146 public MCP server configs (26 Jul 2026); **40.9% declare no credential or recognised auth header for a remote server**. Reproducible offline. [Read the findings](https://www.sattyamjjain.in/research/state-of-mcp-security-2026)
 - **Provael:** red-team and assurance for vision-language-action robot policies, in simulation, with every result reported against a benign control and a 95% interval. **Black Hat Europe 2026 Arsenal** and a **NeurIPS 2026 RoboPAD workshop** poster. I also wrote the **Embodied AI Security Top 10**. [provael.com](https://www.provael.com)
 - **Agentify:** Attri.ai's first multi-agent platform (**25+ agents**, MCP integrations across 25+ services), with a cascading model router and E2B micro-VM sandboxing. Since then, **100+ agents** built across newer products and internal operations
 - **MannSetu:** solo-built, voice-first AI mental wellness companion for India, live at [mannsetu.com](https://mannsetu.com) with early users
@@ -92,8 +92,8 @@ I'm building the open-source security infrastructure for AI agents: static analy
 
 | Layer | Project | What It Does |
 |-------|---------|-------------|
-| **Pre-deployment scanning** | [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) | Static scanner for MCP and agent pipelines: 640+ rules, SARIF, GitHub Action, OWASP Agentic and MCP Top-10 coverage |
-| **Runtime contract layer** | [agent-airlock](https://github.com/sattyamjjain/agent-airlock) | In-process contract layer for AI agent tool calls: argument validation, ghost-argument stripping, capability leases. 13,000+ tests |
+| **Pre-deployment scanning** | [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) | Static scanner for MCP and agent pipelines: 850+ rules, SARIF, GitHub Action, OWASP Agentic and MCP Top-10 coverage. [auditkit.sattyamjjain.in](https://auditkit.sattyamjjain.in) |
+| **Runtime contract layer** | [agent-airlock](https://github.com/sattyamjjain/agent-airlock) | In-process contract layer for AI agent tool calls: argument validation, ghost-argument stripping, capability leases. 33,000+ tests. [airlock.sattyamjjain.in](https://airlock.sattyamjjain.in) |
 | **Operations control plane** | [ferrumdeck](https://github.com/sattyamjjain/ferrumdeck) | Rust governance engine, budget enforcement, deny-by-default policies |
 | **Agent memory** | [mnemo](https://github.com/sattyamjjain/mnemo) | On-prem, MCP-native agent memory with a hash-chained log an auditor can verify |
 | **Browser security** | [zerotrust](https://github.com/sattyamjjain/zerotrust) | On-device AI threat detection, privacy-first, runs entirely in browser |
@@ -107,7 +107,7 @@ I'm building the open-source security infrastructure for AI agents: static analy
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/sattyamjjain/agent-audit-kit"><b>agent-audit-kit</b></a><br/>
-      <sub>Static scanner for MCP-connected agent pipelines. 640+ rules, OWASP Agentic and MCP Top-10, GitHub Action, SARIF, and the State of MCP Security 2026 census.</sub><br/><br/>
+      <sub>Static scanner for MCP-connected agent pipelines. 850+ rules, OWASP Agentic and MCP Top-10, GitHub Action, SARIF, and the State of MCP Security 2026 census.</sub><br/><br/>
       <img src="https://img.shields.io/github/stars/sattyamjjain/agent-audit-kit?style=flat&label=stars" />
       <img src="https://img.shields.io/github/languages/top/sattyamjjain/agent-audit-kit?style=flat" />
     </td>
